@@ -1,9 +1,9 @@
-## Base URL
+# Base URL
 /api.php?
 
 Your API key is the same as your Google Authenticator Secret. You must enable Two Factor Authentication to use API.
 
-# Account
+## Account
 
 * Method:
 
@@ -25,7 +25,7 @@ key=[string]&action=getaccount
 Content: {"success":false,"message":"API Key invalid","result":"error"}
 
 
-# Addresses
+## Addresses
 * Method:
 
 GET
@@ -46,7 +46,7 @@ key=[string]&action=getaddresses
 * Code: 401 UNAUTHORIZED 
 Content: {"success":false,"message":"API Key invalid","result":"error"}
 
-# Transactions
+## Transactions
 * Method:
 
 GET
@@ -67,7 +67,7 @@ key=[string]&action=gettransactions
 * Code: 401 UNAUTHORIZED 
 Content: {"success":false,"message":"API Key invalid","result":"error"}
 
-# Balance
+## Balance
 * Method:
 
 GET
@@ -88,7 +88,7 @@ key=[string]&action=getbalance
 * Code: 401 UNAUTHORIZED 
 Content: {"success":false,"message":"API Key invalid","result":"error"}
 
-# New Address
+## New Address
 * Method:
 
 GET
@@ -109,7 +109,7 @@ key=[string]&action=getnewaddress
 * Code: 401 UNAUTHORIZED 
 Content: {"success":false,"message":"API Key invalid","result":"error"}
 
-# Withdraw
+## Withdraw
 * Method:
 
 POST
@@ -144,7 +144,7 @@ Content: {"success":false,"message":"<Withdrawal Error>","result":"error"}
 * Code: 401 UNAUTHORIZED 
 Content: {"success":false,"message":"API Key invalid","result":"error"}
 
-# Other Errors
+## Other Errors
 * Code: 401 UNAUTHORIZED 
 Content: {"success":false,"message":"You MUST provide an API key","result":"error"}
 
