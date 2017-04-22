@@ -1,12 +1,9 @@
-# Account
-
-Returns json data for user's account.
+## Base URL
+/api.php?
 
 Your API key is the same as your Google Authenticator Secret. You must enable Two Factor Authentication to use API.
 
-BASE URL
-
-/api.php?
+# Account
 
 * Method:
 
